@@ -1,0 +1,128 @@
+
+h1,h2,h3 { 
+	margin:0;
+	padding:0;
+}
+
+a.read_more_button { 
+	background-image:url(../images/more_button.png);
+	background-repeat:no-repeat;
+	background-color:transparent;
+	display:block;
+	width:42px;
+	height:20px;
+	margin:5px 0px 5px 0px;
+}
+
+
+ul.links_list { 
+	margin:0;
+	padding:3px 0px 3px 18px;
+	list-style:disc;
+	list-style-type:disc;
+}
+
+ul.news_list { 
+	padding:0px 0px 0px 0px;
+	list-style:none;
+	list-style-type:none;
+	margin:10px 0px 0px 0px;
+}
+
+ul.news_list li { 
+	display:block;
+	margin-bottom:5px;
+	padding:7px 0px 5px 0px;
+}
+
+ul.news_list li p { 
+	padding:0;
+	margin:0;	
+}
+
+
+ul.news_list li img { 
+	margin-right:8px;
+	margin-top:3px;
+	float:left;
+}
+
+
+ul.footer_list { 
+	padding:0px 0px 0px 0px;
+	list-style:none;
+	list-style-type:none;
+	margin:10px 0px 0px 0px;
+}
+
+ul.footer_list li { 
+	padding:2px 0px 2px 0px; 
+	border-bottom:1px solid #1f1f1f;
+	border-top:1px solid #353535;
+}
+
+ul.footer_list li a { 
+	font-size:13px;
+	color:#717171;
+	text-decoration:none;
+}
+
+ul.footer_list li a:hover { 
+	font-size:13px;
+	color:#fefefe;
+	text-decoration:none;
+}
+
+
+blockquote { 
+	margin:0;
+	padding:0;
+	font-size:13px;
+	color:#5e5e5e;
+	font-style:italic;
+}
+
+
+form.contact_form input { 
+	display:block;
+	background-image:url(../images/textfield_small.png);
+	background-color:transparent;
+	background-repeat:no-repeat;
+	width:195px;
+	height:26px;
+	border:0;
+	color:#000;
+	padding:2px 7px 0px 7px;
+	margin:5px 0px 10px 0px;
+	outline:none;
+}
+
+form.contact_form textarea { 
+	display:block;
+	background-image:url(../images/textfield_big.png);
+	background-color:transparent;
+	background-repeat:no-repeat;
+	width:199px;
+	height:58px;
+	border:0;
+	color:#000;
+	padding:5px;
+	margin:5px 0px 10px 0px;
+	outline:none;
+	resize:none;
+}
+
+form.contact_form .submit_button { 
+	display:block;
+	background-image:url(../images/submit_button.png);
+	background-color:transparent;
+	background-repeat:no-repeat;
+	width:65px;
+	height:26px;
+	border:0;
+	color:#000;
+	padding:0;
+	margin:0px 17px 0px auto;
+	outline:none;
+	resize:none;
+}

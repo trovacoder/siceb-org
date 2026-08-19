@@ -1,0 +1,46 @@
+
+#### CC BEGIN WEBSITE ACCESS MANAGER ####
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php
+
+#RewriteRule ^(.*)/(.*)/(.*).html$ indicadores.php?num=$1&mun=$2&entfed=$3
+
+#### CC END WEBSITE ACCESS MANAGER ####
+
+#### Bloqueo de archivos sensibles ####
+<FilesMatch "(\.env|\.env\.example|\.sql|\.log|\.htpasswd|\.git.*|composer\.(json|lock))$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<Files .htaccess>
+    Order allow,deny
+    Deny from all
+</Files>
+
+Options -Indexes
+#### Fin bloqueo de archivos sensibles ####
+
+#### Política de caché ####
+# Apache no enviaba NINGÚN encabezado Cache-Control, solo Last-Modified y
+# ETag. Ante esa ausencia el navegador aplica "caché heurística": guarda el
+# archivo y lo reutiliza durante horas sin volver a consultar al servidor
+# (la regla habitual es ~10% del tiempo transcurrido desde Last-Modified).
+# Por eso un despliegue podía tardar horas en verse en un teléfono que ya
+# había visitado el sitio.
+#
+# "no-cache" NO desactiva la caché: permite guardar la copia pero obliga a
+# revalidarla en cada visita. Con el ETag que Apache ya envía, la respuesta
+# habitual es un 304 vacío — barato — y en cuanto el archivo cambia llega
+# la versión nueva de inmediato.
+#
+# Se aplica también al HTML: si la página quedara cacheada seguiría
+# apuntando a la URL vieja de los assets y el versionado ?v= no serviría.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(html|php|css|js)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>
+#### Fin política de caché ####

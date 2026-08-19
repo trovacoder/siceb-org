@@ -1,0 +1,46 @@
+# Sistema / SO
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+
+# PHP / servidor
+error_log
+*.log
+phpinfo.php
+
+# Credenciales / entorno
+.env
+.htpasswd
+Scripts/Cnx/datos_SITE.php
+
+# Backups manuales (usar git para historial, no archivos sueltos)
+*_bkup*
+*_BKUP*
+*_orig*
+*_ORIG*
+*bkup*
+Copia de *
+Copia_*
+
+# Módulo de indicadores (código fuente PHP). Se mantiene fuera del
+# repositorio público por decisión del autor; vive en la VM de producción.
+sd/
+
+# Módulo de mapas cloropléticos (amCharts 5) y sus geodatos.
+# Excluidos deliberadamente del repositorio por el licenciamiento comercial
+# de amCharts — ver la nota en README.md. Viven solo en la VM de producción.
+maps/mexicojs/
+mexicojs/
+
+# Estado local de Claude Code
+.claude/
+
+# Widget de contraseña Flash de CoffeeCup (obsoleto, sin pwd.swf).
+# Contiene credenciales de ejemplo en texto plano; se conserva en la VM/local
+# pero no se publica.
+pwd.apw
+pwd.html
+pwd.swf

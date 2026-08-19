@@ -1,0 +1,39 @@
+#### CC BEGIN WEBSITE ACCESS MANAGER ####
+
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+
+<FilesMatch "(\.env|\.sql|\.log|\.htpasswd|\.git.*)$">
+order allow,deny
+deny from all
+</FilesMatch>
+
+Options All -Indexes
+IndexIgnore *
+
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php
+
+RewriteRule ^(.*)/(.*)/(.*).html$ masinfoa11.php?entfed=$1&idnum=$2&idmun=$3
+
+
+
+
+# RewriteRule ^sd/(.+)$ http://www.siceb.org/dv/$1 [R=301,L]
+# RewriteRule ^(([^/]+/)*[^.]+)$ /$1.php [L]
+
+# serve custom error pages
+ErrorDocument 400 /errors/400.html
+ErrorDocument 401 /errors/401.html
+ErrorDocument 403 /errors/403.html
+ErrorDocument 404 /errors/404.html
+ErrorDocument 500 /errors/500.html
+
+
+
+
+#### CC END WEBSITE ACCESS MANAGER ####

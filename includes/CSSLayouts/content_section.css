@@ -1,0 +1,122 @@
+/*
+This rule defines the positining and dimensions of the main layout div. It SHOULD NOT BE MODIFIED by hand.
+*/
+div.content_section{
+	margin-right:auto;
+	margin-left:auto;
+	position:static;
+	width:718px;
+}
+/*
+Body CSS rules start
+
+This section holds the CSS rules for the HTML body and may also contain general typography definitions. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+/*Body CSS rules end*/
+
+/*
+Content Boxes design CSS rules start
+
+This section holds the CSS rules for the content Boxes. The content Boxes are divs that will hold the page content (text, images etc., but not other Flexi CSS Layouts Boxes). You may also find typography rules here. If you want to check or change any CSS property you will probably find it here. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .content_section_row_1_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:176px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:176px;
+}
+
+div.cssLO .content_section_column_1_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:186px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:186px;
+}
+
+div.cssLO .content_section_column_2_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:186px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:186px;
+}
+
+div.cssLO .content_section_column_3_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:186px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:186px;
+}
+
+/*Content Boxes design CSS rules end*/
+
+/*
+Container Boxes design CSS rules start
+
+In this section are found design rules for the Boxes that are used as containers for other Boxes. Styles defined here are applied on all the container's respective children. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .content_section_row_2_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:186px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:186px;
+}
+
+div.cssLO .content_section_wrapper_design{
+	background-color:transparent;
+	margin-top:0px;
+	margin-right:0px;
+	margin-bottom:0px;
+	margin-left:0px;
+	padding-top:0px;
+	padding-right:12px;
+	padding-bottom:0px;
+	padding-left:20px;
+	min-height:362px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:362px;
+}
+
+/*Container Boxes design CSS rules end*/
+
+/*
+Layout CSS rules start
+
+This section contains layout rules that handle the positioning and dimensions of each layout element. Please DO NOT MODIFY this by hand!
+*/
+.content_section_wrapper_layout{
+	width:718px;
+}
+
+.content_section_row_1_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.content_section_row_2_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.content_section_column_1_layout{
+	width:228px;
+}
+
+.content_section_column_2_layout{
+	width:228px;
+}
+
+.content_section_column_3_layout{
+	width:230px;
+}
+
+/*Layout CSS rules end*/

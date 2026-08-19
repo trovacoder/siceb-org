@@ -1,0 +1,203 @@
+.JQuerySliderShow {
+  display: block;
+}
+.JQuerySliderHide {
+  display: none;
+}
+.JQSlider {
+  position: relative;
+  text-align: left;
+}
+/* reset slider inner li*/
+.JQSlider li li {
+  width: auto;
+  height: auto;
+  list-style-type: disc;
+  list-style-position: outside;
+  list-style-image: none;
+}
+/* content style start */
+#JQuerySlider2 .header {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  padding: 0px 0px 0px 0px;
+  color: #0f0f0f;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: left top;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 100%;
+}
+#JQuerySlider2 .subheader {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  padding: 0px 0px 0px 0px;
+  color: #000000;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: left top;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 100%;
+}
+#JQuerySlider2 .paragraph {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  padding: 0px 0px 0px 0px;
+  color: #000000;
+  text-align: left;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: left top;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  line-height: 100%;
+}
+/* content style end */
+/* content style end */
+#JQuerySlider2Container {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  padding: 0px 5px 0px 5px;
+  position: relative;
+  width: 950px;
+  height: 357px;
+  color: #000000;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: left top;
+}
+#JQuerySlider2 {
+  width: 950px;
+  height: 357px;
+  overflow: hidden;
+}
+#JQuerySlider2 img {
+  border-left: 0 none #000000;
+  border-top: 0 none #000000;
+  border-bottom: 0 none #000000;
+  border-right: 0 none #000000;
+}
+#JQuerySlider2 ul, #JQuerySlider2 li {
+  margin: 0 0 0 0;
+  padding: 0 0 0 0;
+  position: relative;
+  list-style-type: none;
+  list-style-position: outside;
+  list-style-image: none;
+}
+#JQuerySlider2 li {
+  width: 950px;
+  height: 357px;
+}
+/*	inner back button positioning */
+#JQuerySlider2_back_in {
+  position: absolute;
+  top: 153.5px;
+  left: -10px;
+}
+/*	inner back button normal state */
+#JQuerySlider2_back_in {
+  background: transparent url('../../images/slider_prev_button.png') no-repeat left top scroll;
+  font: normal normal normal 12px/100% Arial,Helvetica,sans-serif;
+  border-left: 0px solid #000000;
+  border-top: 0px solid #000000;
+  border-bottom: 0px solid #000000;
+  border-right: 0px solid #000000;
+  padding: 0px 0px 0px 0px;
+  width: 45px;
+  height: 50px;
+  cursor: pointer;
+  right: auto;
+  bottom: auto;
+  color: #000000;
+  text-decoration: none;
+  text-align: left;
+  text-transform: none;
+}
+/*	inner back button hover state */
+#JQuerySlider2_back_in.hover {
+  background: transparent url('../../images/slider_prev_button_over.png') no-repeat left top scroll;
+  font: normal normal normal 12px/100% Arial,Helvetica,sans-serif;
+  border-left: 0px solid #000000;
+  border-top: 0px solid #000000;
+  border-bottom: 0px solid #000000;
+  border-right: 0px solid #000000;
+  padding: 0px 0px 0px 0px;
+  width: 45px;
+  height: 50px;
+  cursor: pointer;
+  color: #000000;
+  text-decoration: none;
+  text-align: left;
+  text-transform: none;
+}
+/*	inner next button positioning */
+#JQuerySlider2_next_in {
+  position: absolute;
+  top: 153.5px;
+  left: auto;
+}
+/*	inner next button normal state */
+#JQuerySlider2_next_in {
+  background: transparent url('../../images/slider_next_button.png') no-repeat left top scroll;
+  font: normal normal normal 12px/100% Arial,Helvetica,sans-serif;
+  border-left: 0px solid #000000;
+  border-top: 0px solid #000000;
+  border-bottom: 0px solid #000000;
+  border-right: 0px solid #000000;
+  padding: 0px 0px 0px 0px;
+  width: 45px;
+  height: 50px;
+  cursor: pointer;
+  right: -10px;
+  bottom: auto;
+  color: #000000;
+  text-decoration: none;
+  text-align: left;
+  text-transform: none;
+}
+/*	inner next button hover state */
+#JQuerySlider2_next_in.hover {
+  background: transparent url('../../images/slider_next_button_over.png') no-repeat left top scroll;
+  font: normal normal normal 12px/100% Arial,Helvetica,sans-serif;
+  border-left: 0px solid #000000;
+  border-top: 0px solid #000000;
+  border-bottom: 0px solid #000000;
+  border-right: 0px solid #000000;
+  padding: 0px 0px 0px 0px;
+  width: 45px;
+  height: 50px;
+  cursor: pointer;
+  color: #000000;
+  text-decoration: none;
+  text-align: left;
+  text-transform: none;
+}
+#JQuerySlider2 .ContentBox_1_slide1 {
+  background: transparent none no-repeat left top scroll;
+  font: normal normal bold 20px/100% Arial,Helvetica,sans-serif;
+  border-left: 0px none #000000;
+  border-top: 0px none #000000;
+  border-bottom: 0px none #000000;
+  border-right: 0px none #000000;
+  padding: 0px 0px 0px 0px;
+  color: #000000;
+  text-decoration: none;
+  text-align: center;
+}

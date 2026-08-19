@@ -1,0 +1,1 @@
+{"skin":"skin7","colorscheme":"default","isCustomSkin":false,"bgType":"skin7"}

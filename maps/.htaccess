@@ -1,0 +1,13 @@
+#### CC BEGIN WEBSITE ACCESS MANAGER ####
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+Options All -Indexes
+IndexIgnore *
+
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php
+#### CC END WEBSITE ACCESS MANAGER ####

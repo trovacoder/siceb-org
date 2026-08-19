@@ -1,0 +1,625 @@
+/*
+This rule defines the positining and dimensions of the main layout div. It SHOULD NOT BE MODIFIED by hand.
+*/
+div.indexPageLayout{
+	margin-right:auto;
+	margin-left:auto;
+	position:static;
+	width:100%;
+	min-width:1280px;
+	max-width:2000px;
+}
+/*
+Body CSS rules start
+
+This section holds the CSS rules for the HTML body and may also contain general typography definitions. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+.indexPageLayout_body_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+}
+
+/*Body CSS rules end*/
+
+/*
+Container Boxes design CSS rules start
+
+In this section are found design rules for the Boxes that are used as containers for other Boxes. Styles defined here are applied on all the container's respective children. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .indexPageLayout_wrapper_design{
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:left;
+	color:#076799;
+	background-color:transparent;
+	font-size:14px;
+	line-height:150%;
+	margin:0px;
+	padding:0px;
+	min-height:1429px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:1429px;
+}
+
+.indexPageLayout_wrapper_design a{
+	color:#076799;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.indexPageLayout_wrapper_design a:hover{
+	color:#666666;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.indexPageLayout_wrapper_design a:visited{
+	color:#076799;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.indexPageLayout_wrapper_design a:active{
+	color:#076799;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.indexPageLayout_wrapper_design p{
+	color:#454f4f;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.indexPageLayout_wrapper_design h1{
+	color:#000000;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:29px;
+	line-height:150%;
+}
+
+.indexPageLayout_wrapper_design h2{
+	color:#000000;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:17px;
+	line-height:150%;
+}
+
+.indexPageLayout_wrapper_design h3{
+	color:#eeeeee;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:16px;
+	line-height:150%;
+}
+
+div.cssLO .indexPageLayout_header_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/logo_background.png');
+	margin:0px;
+	padding-top:10px;
+	padding-right:0px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:63px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:63px;
+}
+
+div.cssLO .indexPageLayout_logo_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:63px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:63px;
+}
+
+div.cssLO .indexPageLayout_top_navigation_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/header_big_background.png');
+	margin:0px;
+	padding:0px;
+	min-height:75px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:75px;
+}
+
+div.cssLO .indexPageLayout_header_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:75px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:75px;
+}
+
+div.cssLO .indexPageLayout_navigation_centered_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:no-repeat;
+	background-position:left top;
+	background-image:url('../../images/header_background.png');
+	margin:0px;
+	padding-top:0px;
+	padding-right:160px;
+	padding-bottom:0px;
+	padding-left:160px;
+	min-height:75px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:75px;
+}
+
+div.cssLO .indexPageLayout_header_centered_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:75px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:75px;
+}
+
+div.cssLO .indexPageLayout_middle_design{
+	background-color:#f3f7f7;
+	background-image:none;
+	margin:0px;
+	padding:0px;
+	min-height:970px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:970px;
+}
+
+div.cssLO .indexPageLayout_showcase_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/showcase_big_background.png');
+	margin:0px;
+	padding:0px;
+	min-height:578px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:578px;
+}
+
+div.cssLO .indexPageLayout_row_3_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:398px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:398px;
+}
+
+div.cssLO .indexPageLayout_row_3_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:398px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:398px;
+}
+
+div.cssLO .indexPageLayout_column_5_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:no-repeat;
+	background-position:left top;
+	background-image:url('../../images/showcase_background.png');
+	margin:0px;
+	padding:0px;
+	min-height:398px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:398px;
+}
+
+div.cssLO .indexPageLayout_column_5_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:398px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:398px;
+}
+
+div.cssLO .indexPageLayout_row_4_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:180px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:180px;
+}
+
+div.cssLO .indexPageLayout_row_4_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:180px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:180px;
+}
+
+div.cssLO .indexPageLayout_row_2_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:392px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:392px;
+}
+
+div.cssLO .indexPageLayout_row_2_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:392px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:392px;
+}
+
+div.cssLO .indexPageLayout_footer_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/footer_background.png');
+	margin:0px;
+	padding:0px;
+	min-height:244px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:244px;
+}
+
+div.cssLO .indexPageLayout_footer_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:244px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:244px;
+}
+
+/*Container Boxes design CSS rules end*/
+
+/*
+Content Boxes design CSS rules start
+
+This section holds the CSS rules for the content Boxes. The content Boxes are divs that will hold the page content (text, images etc., but not other Flexi CSS Layouts Boxes). You may also find typography rules here. If you want to check or change any CSS property you will probably find it here. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .indexPageLayout_logo_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:no-repeat;
+	background-position:left top;
+	background-image:url('../../images/logo.png');
+	margin:0px;
+	padding:0px;
+	min-height:63px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:63px;
+}
+
+div.cssLO .indexPageLayout_search_design{
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:right;
+	color:#076799;
+	background-color:transparent;
+	font-size:14px;
+	line-height:150%;
+	margin:0px;
+	padding:0px;
+	min-height:63px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:63px;
+}
+
+div.cssLO .indexPageLayout_row_1_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:0px;
+	padding-right:118px;
+	padding-bottom:25px;
+	padding-left:118px;
+	min-height:50px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:50px;
+}
+
+div.cssLO .indexPageLayout_column_7_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:12px;
+	padding-right:0px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:386px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:386px;
+}
+
+div.cssLO .indexPageLayout_column_6_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:180px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:180px;
+}
+
+div.cssLO .indexPageLayout_column_3_design{
+	background-color:transparent;
+	margin-top:30px;
+	margin-right:0px;
+	margin-bottom:0px;
+	margin-left:0px;
+	padding-top:0px;
+	padding-right:0px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:362px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:362px;
+}
+
+div.cssLO .indexPageLayout_column_4_design{
+	background-color:transparent;
+	margin-top:30px;
+	margin-right:0px;
+	margin-bottom:30px;
+	margin-left:0px;
+	padding-top:5px;
+	padding-right:25px;
+	padding-bottom:0px;
+	padding-left:25px;
+	border-top:solid 0px #000000;
+	border-right:solid 0px #000000;
+	border-bottom:solid 0px #000000;
+	border-left:solid 1px #d6e3e3;
+	min-height:327px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:327px;
+}
+
+div.cssLO .indexPageLayout_footer_centered_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:244px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:244px;
+}
+
+div.cssLO .indexPageLayout_copyright_design{
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:center;
+	color:#828282;
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	font-size:12px;
+	line-height:150%;
+	background-image:url('../../images/copyright_background.png');
+	margin:0px;
+	padding-top:15px;
+	padding-right:0px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:52px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:52px;
+}
+
+/*Content Boxes design CSS rules end*/
+
+/*
+Layout CSS rules start
+
+This section contains layout rules that handle the positioning and dimensions of each layout element. Please DO NOT MODIFY this by hand!
+*/
+.indexPageLayout_wrapper_layout{
+	width:100%;
+}
+
+.indexPageLayout_header_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.indexPageLayout_logo_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_logo_layout{
+	width:175px;
+}
+
+.indexPageLayout_search_layout{
+	width:785px;
+}
+
+.indexPageLayout_top_navigation_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.indexPageLayout_header_xtdalignwrapper_layout{
+	width:1280px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_navigation_centered_layout{
+	width:1280px;
+}
+
+.indexPageLayout_header_centered_xtdalignwrapper_layout{
+	width:100%;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_row_1_layout{
+	width:100%;
+}
+
+.indexPageLayout_middle_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.indexPageLayout_showcase_layout{
+	width:100%;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_row_3_layout{
+	width:100%;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_row_3_xtdalignwrapper_layout{
+	width:1280px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_column_5_layout{
+	width:1280px;
+}
+
+.indexPageLayout_column_5_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_column_7_layout{
+	width:960px;
+}
+
+.indexPageLayout_row_4_layout{
+	width:100%;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_row_4_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_column_6_layout{
+	width:960px;
+}
+
+.indexPageLayout_row_2_layout{
+	width:100%;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_row_2_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_column_3_layout{
+	width:718px;
+}
+
+.indexPageLayout_column_4_layout{
+	width:242px;
+}
+
+.indexPageLayout_footer_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.indexPageLayout_footer_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.indexPageLayout_footer_centered_layout{
+	width:960px;
+}
+
+.indexPageLayout_copyright_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+/*Layout CSS rules end*/

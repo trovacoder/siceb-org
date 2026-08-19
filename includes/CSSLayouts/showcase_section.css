@@ -1,0 +1,313 @@
+/*
+This rule defines the positining and dimensions of the main layout div. It SHOULD NOT BE MODIFIED by hand.
+*/
+div.showcase_section{
+	margin-right:auto;
+	margin-left:auto;
+	position:static;
+	width:960px;
+}
+/*
+Body CSS rules start
+
+This section holds the CSS rules for the HTML body and may also contain general typography definitions. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+/*Body CSS rules end*/
+
+/*
+Content Boxes design CSS rules start
+
+This section holds the CSS rules for the content Boxes. The content Boxes are divs that will hold the page content (text, images etc., but not other Flexi CSS Layouts Boxes). You may also find typography rules here. If you want to check or change any CSS property you will probably find it here. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .showcase_section_row_3_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:11px;
+	padding-right:5px;
+	padding-bottom:0px;
+	padding-left:24px;
+	min-height:25px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:25px;
+}
+
+div.cssLO .showcase_section_column_4_design{
+	font-family:Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:center;
+	color:#000000;
+	background-color:transparent;
+	font-size:12px;
+	line-height:150%;
+	margin:0px;
+	padding:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_column_5_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:0px;
+	padding-right:5px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_row_5_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:11px;
+	padding-right:5px;
+	padding-bottom:0px;
+	padding-left:24px;
+	min-height:25px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:25px;
+}
+
+div.cssLO .showcase_section_column_6_design{
+	font-family:Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:center;
+	color:#000000;
+	background-color:transparent;
+	font-size:12px;
+	line-height:150%;
+	margin:0px;
+	padding:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_column_7_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:0px;
+	padding-right:5px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_row_7_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:11px;
+	padding-right:5px;
+	padding-bottom:0px;
+	padding-left:24px;
+	min-height:25px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:25px;
+}
+
+div.cssLO .showcase_section_column_8_design{
+	font-family:Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:center;
+	color:#000000;
+	background-color:transparent;
+	font-size:12px;
+	line-height:150%;
+	margin:0px;
+	padding:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_column_9_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:0px;
+	padding-right:5px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+/*Content Boxes design CSS rules end*/
+
+/*
+Container Boxes design CSS rules start
+
+In this section are found design rules for the Boxes that are used as containers for other Boxes. Styles defined here are applied on all the container's respective children. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .showcase_section_row_4_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_column_1_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:no-repeat;
+	background-position:left top;
+	background-image:url('../../images/panel_background.png');
+	margin-top:0px;
+	margin-right:4px;
+	margin-bottom:0px;
+	margin-left:4px;
+	padding:0px;
+	min-height:180px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:180px;
+}
+
+div.cssLO .showcase_section_row_6_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_column_2_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:no-repeat;
+	background-position:left top;
+	background-image:url('../../images/panel_background.png');
+	margin-top:0px;
+	margin-right:4px;
+	margin-bottom:0px;
+	margin-left:4px;
+	padding:0px;
+	min-height:180px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:180px;
+}
+
+div.cssLO .showcase_section_row_8_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:144px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:144px;
+}
+
+div.cssLO .showcase_section_column_3_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:no-repeat;
+	background-position:left top;
+	background-image:url('../../images/panel_background.png');
+	margin-top:0px;
+	margin-right:4px;
+	margin-bottom:0px;
+	margin-left:4px;
+	padding:0px;
+	min-height:180px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:180px;
+}
+
+div.cssLO .showcase_section_wrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:180px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:180px;
+}
+
+/*Container Boxes design CSS rules end*/
+
+/*
+Layout CSS rules start
+
+This section contains layout rules that handle the positioning and dimensions of each layout element. Please DO NOT MODIFY this by hand!
+*/
+.showcase_section_wrapper_layout{
+	width:960px;
+}
+
+.showcase_section_column_1_layout{
+	width:320px;
+}
+
+.showcase_section_row_3_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.showcase_section_row_4_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.showcase_section_column_4_layout{
+	width:100px;
+}
+
+.showcase_section_column_5_layout{
+	width:212px;
+}
+
+.showcase_section_column_2_layout{
+	width:320px;
+}
+
+.showcase_section_row_5_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.showcase_section_row_6_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.showcase_section_column_6_layout{
+	width:100px;
+}
+
+.showcase_section_column_7_layout{
+	width:212px;
+}
+
+.showcase_section_column_3_layout{
+	width:320px;
+}
+
+.showcase_section_row_7_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.showcase_section_row_8_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.showcase_section_column_8_layout{
+	width:100px;
+}
+
+.showcase_section_column_9_layout{
+	width:212px;
+}
+
+/*Layout CSS rules end*/

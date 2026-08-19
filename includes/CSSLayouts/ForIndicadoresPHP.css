@@ -1,0 +1,548 @@
+/*
+This rule defines the positining and dimensions of the main layout div. It SHOULD NOT BE MODIFIED by hand.
+*/
+div.ForIndicadoresPHP{
+	margin-right:auto;
+	margin-left:auto;
+	position:static;
+	width:100%;
+	min-width:1280px;
+	max-width:2000px;
+}
+/*
+Body CSS rules start
+
+This section holds the CSS rules for the HTML body and may also contain general typography definitions. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+.ForIndicadoresPHP_body_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+}
+
+/*Body CSS rules end*/
+
+/*
+Container Boxes design CSS rules start
+
+In this section are found design rules for the Boxes that are used as containers for other Boxes. Styles defined here are applied on all the container's respective children. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .ForIndicadoresPHP_wrapper_design{
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:left;
+	color:#076799;
+	background-color:transparent;
+	font-size:14px;
+	line-height:150%;
+	margin:0px;
+	padding:0px;
+	min-height:700px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:700px;
+}
+
+.ForIndicadoresPHP_wrapper_design a{
+	color:#076799;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.ForIndicadoresPHP_wrapper_design a:hover{
+	color:#666666;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.ForIndicadoresPHP_wrapper_design a:visited{
+	color:#076799;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.ForIndicadoresPHP_wrapper_design a:active{
+	color:#076799;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:14px;
+	line-height:150%;
+}
+
+.ForIndicadoresPHP_wrapper_design p{
+	color:#454f4f;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:center;
+	font-size:14px;
+	line-height:150%;
+}
+
+.ForIndicadoresPHP_wrapper_design h1{
+	color:#000000;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:29px;
+	line-height:150%;
+}
+
+.ForIndicadoresPHP_wrapper_design h2{
+	color:#000000;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:17px;
+	line-height:150%;
+}
+
+.ForIndicadoresPHP_wrapper_design h3{
+	color:#eeeeee;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	text-align:left;
+	font-size:16px;
+	line-height:150%;
+}
+
+div.cssLO .ForIndicadoresPHP_header_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/logo_background.png');
+	margin:0px;
+	padding-top:10px;
+	padding-right:0px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:23px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:23px;
+}
+
+div.cssLO .ForIndicadoresPHP_logo_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:23px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:23px;
+}
+
+div.cssLO .ForIndicadoresPHP_top_navigation_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/header_big_background.png');
+	margin:0px;
+	padding:0px;
+	min-height:71px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:71px;
+}
+
+div.cssLO .ForIndicadoresPHP_header_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:71px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:71px;
+}
+
+div.cssLO .ForIndicadoresPHP_navigation_centered_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:no-repeat;
+	background-position:left top;
+	background-image:url('../../images/header_background.png');
+	margin:0px;
+	padding-top:0px;
+	padding-right:160px;
+	padding-bottom:0px;
+	padding-left:160px;
+	min-height:71px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:71px;
+}
+
+div.cssLO .ForIndicadoresPHP_header_centered_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:71px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:71px;
+}
+
+div.cssLO .ForIndicadoresPHP_middle_design{
+	background-color:#f3f7f7;
+	background-image:none;
+	margin:0px;
+	padding:0px;
+	min-height:527px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:527px;
+}
+
+div.cssLO .ForIndicadoresPHP_middle_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:527px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:527px;
+}
+
+div.cssLO .ForIndicadoresPHP_row_2_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/content_background.png');
+	margin:0px;
+	padding:0px;
+	min-height:527px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:527px;
+}
+
+div.cssLO .ForIndicadoresPHP_row_2_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:527px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:527px;
+}
+
+div.cssLO .ForIndicadoresPHP_footer_design{
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	background-image:url('../../images/footer_background.png');
+	margin:0px;
+	padding:0px;
+	min-height:47px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:47px;
+}
+
+div.cssLO .ForIndicadoresPHP_footer_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:47px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:47px;
+}
+
+div.cssLO .ForIndicadoresPHP_footer_centered_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:47px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:47px;
+}
+
+div.cssLO .ForIndicadoresPHP_footer_centered_xtdalignwrapper_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:47px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:47px;
+}
+
+/*Container Boxes design CSS rules end*/
+
+/*
+Content Boxes design CSS rules start
+
+This section holds the CSS rules for the content Boxes. The content Boxes are divs that will hold the page content (text, images etc., but not other Flexi CSS Layouts Boxes). You may also find typography rules here. If you want to check or change any CSS property you will probably find it here. Although it is recomended that you do all the editing with the Flexi CSS Layouts Editor, you may change any property that is not a dimension. (Don't change things like 230px, 20% or 14em)
+*/
+div.cssLO .ForIndicadoresPHP_logo_design{
+	background-color:transparent;
+	background-image:none;
+	margin:0px;
+	padding:0px;
+	min-height:23px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:23px;
+}
+
+div.cssLO .ForIndicadoresPHP_search_design{
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:right;
+	color:#076799;
+	background-color:transparent;
+	font-size:14px;
+	line-height:150%;
+	margin:0px;
+	padding:0px;
+	min-height:23px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:23px;
+}
+
+div.cssLO .ForIndicadoresPHP_row_1_design{
+	background-color:transparent;
+	margin:0px;
+	padding-top:0px;
+	padding-right:118px;
+	padding-bottom:27px;
+	padding-left:118px;
+	min-height:45px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:45px;
+}
+
+div.cssLO .ForIndicadoresPHP_column_4_design{
+	background-color:transparent;
+	background-image:none;
+	margin:0px;
+	padding:0px;
+	min-height:527px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:527px;
+}
+
+div.cssLO .ForIndicadoresPHP_column_3_design{
+	background-color:transparent;
+	margin-top:30px;
+	margin-right:0px;
+	margin-bottom:0px;
+	margin-left:0px;
+	padding-top:0px;
+	padding-right:0px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:449px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:449px;
+}
+
+div.cssLO .ForIndicadoresPHP_column_5_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:28px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:28px;
+}
+
+div.cssLO .ForIndicadoresPHP_column_6_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:28px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:28px;
+}
+
+div.cssLO .ForIndicadoresPHP_column_7_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:28px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:28px;
+}
+
+div.cssLO .ForIndicadoresPHP_column_8_design{
+	background-color:transparent;
+	margin:0px;
+	padding:0px;
+	min-height:28px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:28px;
+}
+
+div.cssLO .ForIndicadoresPHP_copyright_design{
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;
+	font-style:normal;
+	font-weight:normal;
+	text-decoration:none;
+	text-align:center;
+	color:#828282;
+	background-color:transparent;
+	background-attachment:scroll;
+	background-repeat:repeat-x;
+	background-position:left top;
+	font-size:12px;
+	line-height:150%;
+	background-image:url('../../images/copyright_background.png');
+	margin:0px;
+	padding-top:15px;
+	padding-right:0px;
+	padding-bottom:0px;
+	padding-left:0px;
+	min-height:7px;/*The min-height and the two succesive height style definitions are needed to define a minimum height for IE6 because it does not recognize the min-height CSS property.*/
+	height:auto !important;
+	height:7px;
+}
+
+/*Content Boxes design CSS rules end*/
+
+/*
+Layout CSS rules start
+
+This section contains layout rules that handle the positioning and dimensions of each layout element. Please DO NOT MODIFY this by hand!
+*/
+.ForIndicadoresPHP_wrapper_layout{
+	width:100%;
+}
+
+.ForIndicadoresPHP_header_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.ForIndicadoresPHP_logo_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.ForIndicadoresPHP_logo_layout{
+	width:175px;
+}
+
+.ForIndicadoresPHP_search_layout{
+	width:785px;
+}
+
+.ForIndicadoresPHP_top_navigation_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.ForIndicadoresPHP_header_xtdalignwrapper_layout{
+	width:1280px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.ForIndicadoresPHP_navigation_centered_layout{
+	width:1280px;
+}
+
+.ForIndicadoresPHP_header_centered_xtdalignwrapper_layout{
+	width:100%;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.ForIndicadoresPHP_row_1_layout{
+	width:100%;
+}
+
+.ForIndicadoresPHP_middle_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.ForIndicadoresPHP_middle_xtdalignwrapper_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.ForIndicadoresPHP_row_2_layout{
+	width:100%;
+}
+
+.ForIndicadoresPHP_row_2_xtdalignwrapper_layout{
+	width:975px;
+	margin-right:auto;
+}
+
+.ForIndicadoresPHP_column_4_layout{
+	width:175px;
+}
+
+.ForIndicadoresPHP_column_3_layout{
+	width:800px;
+}
+
+.ForIndicadoresPHP_footer_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+.ForIndicadoresPHP_footer_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.ForIndicadoresPHP_footer_centered_layout{
+	width:960px;
+}
+
+.ForIndicadoresPHP_footer_centered_xtdalignwrapper_layout{
+	width:960px;
+	margin-right:auto;
+	margin-left:auto;
+	float:none;
+}
+
+.ForIndicadoresPHP_column_5_layout{
+	width:240px;
+}
+
+.ForIndicadoresPHP_column_6_layout{
+	width:240px;
+}
+
+.ForIndicadoresPHP_column_7_layout{
+	width:240px;
+}
+
+.ForIndicadoresPHP_column_8_layout{
+	width:240px;
+}
+
+.ForIndicadoresPHP_copyright_layout{
+	width:100%;
+	margin-right:auto;
+}
+
+/*Layout CSS rules end*/

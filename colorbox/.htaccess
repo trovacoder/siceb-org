@@ -1,0 +1,9 @@
+
+#### CC BEGIN WEBSITE ACCESS MANAGER ####
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+Options All -Indexes
+IndexIgnore *
+#### CC END WEBSITE ACCESS MANAGER ####

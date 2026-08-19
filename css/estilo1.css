@@ -1,0 +1,104 @@
+body {
+	font-family:Helvetica,"Helvetica Neue","Lucida Grande","Lucida Sans Unicode",Sans-Serif,Verdana,Arial;
+	font-size:13px;
+	line-height:1.4em;
+	color:#444; }
+
+h1 {font-size:15px; font-weight:bold; line-height:30px; margin-bottom:5px;} 
+
+.h1{
+	text-align: left; color:#06C; font-weight: bold;
+	}
+	
+h2 {
+	font-size:22px;
+	font-weight:bold;
+	line-height:30px;
+	color:#243945;
+	border-bottom:1px solid #ccc;
+	margin-bottom:10px;
+	padding-top:8px;
+}
+
+h3 {
+	font-size:16px;
+	font-weight:bold;
+	line-height:18px;
+	color:#243945;
+	margin:5px 0;
+	padding-top:10px;
+}
+
+#encabezado {
+	background-image:url(../imgs/banderilla1.png);
+	width:600px;
+	height:140px;
+	margin-left:10px;
+	position:relative;
+	background-color: #999999;
+}
+
+#info {
+	width:600px;
+	text-align: right;
+}
+
+.derecha {
+	text-align: right;
+}
+derecha_neg {
+	font-weight: bold;
+}
+.derechan {
+	text-align: right;
+	font-weight: bold;
+}
+.rot {
+	font-weight: bold;
+}
+
+.texto2 {
+	font-size: 13px; text-align:justify;
+}
+.color1{color:#006; font-weight: bold;}	
+.color2{font-size: 15px;color:#900; font-weight:bold;}
+.color3{font-size: 13px;color:#900; font-weight:bold;}
+
+/* Para las páginas de estados -- Depurar */
+<style type="text/css">
+.Estilo1 {color: #990000;
+	font-weight: bold;
+	font-size: 14px;
+}
+.Estilo27 {font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #000080;
+	font-weight: bold;
+}
+#contenedor #middle #contenido_conMenu #TabbedPanels1 .TabbedPanelsContentGroup .TabbedPanelsContent.TabbedPanelsContentVisible table tr td {
+	font-size: 12px;
+}
+</style>
+<style type="text/css">
+.style5 {color: #FFFFFF; font-family: Arial, Helvetica, sans-serif; font-size: 9px; }
+.style6 {font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+}
+.style7 {	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 11px;
+}
+
+#rightcolumn{
+width:100%;
+min-height: 30px;
+border: 0px solid black;
+margin-left: 0px;
+padding: 2px;
+padding-bottom: 8px;
+}
+
+* html #rightcolumn{ /*IE only style*/
+height: auto;
+}
+

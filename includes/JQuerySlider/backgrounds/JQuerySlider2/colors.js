@@ -1,0 +1,1 @@
+{"main_button_over":"#66ccff","main_button_up":"#ffffff","color2":"#cc6666","color1":"#3399cc","sub_button_over":"#ff6600","sub_button_up":"#33cc99","subheader":"#000000","header":"#0f0f0f","paragraph":"#000000"}

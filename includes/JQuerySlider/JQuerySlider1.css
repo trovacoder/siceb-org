@@ -1,0 +1,261 @@
+.JQuerySliderShow {
+  display: block;
+}
+.JQuerySliderHide {
+  display: none;
+}
+.JQSlider {
+  position: relative;
+}
+/* reset slider inner li*/
+#JQuerySlider1 li li, #JQuerySlider1_navbar_in li li, #JQuerySlider1_numbers_in li li, #JQuerySlider1_bullets_in li li, #JQuerySlider1_navbar li li, #JQuerySlider1_numbers li li, #JQuerySlider1_bullets li li {
+  width: auto;
+  height: auto;
+  list-style-type: disc;
+  list-style-position: outside;
+  list-style-image: none;
+}
+/* content style start */
+#JQuerySlider1 .header {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  padding: 0px 0px 0px 0px;
+  color: #0f0f0f;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: left top;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 100%;
+}
+#JQuerySlider1 .subheader {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  padding: 0px 0px 0px 0px;
+  color: #333333;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: left top;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 100%;
+}
+#JQuerySlider1 .paragraph {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  padding: 0px 0px 0px 0px;
+  color: #ffffff;
+  text-align: left;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: no-repeat;
+  background-position: left top;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  line-height: 100%;
+}
+/* content style end */
+/* content style end */
+#JQuerySlider1Container {
+  border-left: 0px none #0066cc;
+  border-top: 0px none #0066cc;
+  border-bottom: 0px none #0066cc;
+  border-right: 0px none #0066cc;
+  margin: 0px 40px 50px 40px;
+  padding: 0px 0px 0px 0px;
+  position: relative;
+  width: 720px;
+  height: 250px;
+  color: #000000;
+  background-color: transparent;
+  background-image: url('backgrounds/JQuerySlider1/background.png');
+  background-repeat: no-repeat;
+  background-position: left top;
+}
+#JQuerySlider1 {
+  width: 720px;
+  height: 250px;
+}
+#JQuerySlider1 img {
+  border-left: 0 none #000000;
+  border-top: 0 none #000000;
+  border-bottom: 0 none #000000;
+  border-right: 0 none #000000;
+}
+#JQuerySlider1 ul, #JQuerySlider1 li {
+  margin: 0 0 0 0;
+  padding: 0 0 0 0;
+  position: relative;
+  list-style-type: none;
+  list-style-position: outside;
+  list-style-image: none;
+}
+#JQuerySlider1 li {
+  width: 720px;
+  height: 250px;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+/*	nav bar resets */
+#JQuerySlider1_navbar_in, #JQuerySlider1_navbar_in ul, #JQuerySlider1_navbar_in li {
+  margin: 0 0 0 0;
+  padding: 0 0 0 0;
+  position: relative;
+  list-style-type: none;
+  list-style-position: outside;
+  list-style-image: none;
+  width: auto;
+  height: auto;
+}
+/*	nav bar container */
+#JQuerySlider1_navbar_in {
+  position: absolute;
+  top: auto;
+  left: 66px;
+}
+/*	nav bar container */
+#JQuerySlider1_navbar_in {
+  border-left: 0px none transparent;
+  border-top: 0px solid transparent;
+  border-bottom: 0px none transparent;
+  border-right: 0px none transparent;
+  padding: 1px 0px 0px 0px;
+  overflow: hidden;
+  width: auto;
+  height: auto;
+  right: auto;
+  bottom: -50px;
+  background-color: transparent;
+  background-image: none;
+  background-repeat: repeat-y;
+}
+/*	nav bar ul */
+#JQuerySlider1_navbar_in ul {
+  position: relative;
+  overflow: hidden;
+  width: auto;
+  height: auto;
+}
+/*	nav bar element container */
+#JQuerySlider1_navbar_in li {
+  float: left;
+  padding-right: 10px;
+  padding-bottom: 0px;
+}
+/*	nav bar element normal state */
+#JQuerySlider1_navbar_in li a {
+  padding: 10px 0px 0px 7px;
+  float: left;
+  width: 130px;
+  height: 35px;
+  cursor: pointer;
+  text-align: left;
+  color: #333333;
+  background-position: left top;
+  background-image: url('skin9/default/nav_item_up.png');
+  background-repeat: no-repeat;
+  font-size: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+#JQuerySlider1_navbar_in li a span.title {
+  color: #333333;
+  font-size: 12px;
+}
+/*	nav bar element hover state */
+#JQuerySlider1_navbar_in li a.hover {
+  border-left: 0px none transparent;
+  border-bottom: 0px none transparent;
+  border-right: 0px none transparent;
+  padding: 10px 0px 0px 7px;
+  width: 130px;
+  height: 35px;
+  color: #333333;
+  background-image: url('skin9/default/nav_item_over.png');
+  background-position: left top;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  border-top-style: none;
+  border-top-width: 0px;
+}
+#JQuerySlider1_navbar_in li a.hover span.title {
+  color: #000000;
+  font-size: 12px;
+}
+#JQuerySlider1_navbar_in li a.active {
+  border-left: 0px none transparent;
+  border-bottom: 0px none transparent;
+  border-right: 0px none transparent;
+  padding: 10px 0px 0px 7px;
+  width: 130px;
+  height: 35px;
+  text-align: left;
+  color: #333333;
+  background-image: url('skin9/default/nav_item_down.png');
+  background-position: left top;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  border-top-width: 0px;
+  border-top-style: none;
+}
+#JQuerySlider1_navbar_in li a.active span.title {
+  color: #333333;
+  font-size: 12px;
+}
+/*	inner back button positioning */
+#JQuerySlider1_back_in {
+  position: absolute;
+  top: 101.5px;
+  left: -20px;
+}
+/*	inner back button normal state */
+#JQuerySlider1_back_in {
+  background: transparent url('skin9/default/back_button_up.png') repeat top left scroll;
+  width: 47px;
+  height: 47px;
+  cursor: pointer;
+  right: auto;
+  bottom: auto;
+}
+/*	inner back button hover state */
+#JQuerySlider1_back_in.hover {
+  background: transparent url('skin9/default/back_button_over.png') repeat top left scroll;
+  width: 47px;
+  height: 47px;
+  cursor: pointer;
+}
+/*	inner next button positioning */
+#JQuerySlider1_next_in {
+  position: absolute;
+  top: 101.5px;
+  left: auto;
+}
+/*	inner next button normal state */
+#JQuerySlider1_next_in {
+  width: 47px;
+  height: 47px;
+  cursor: pointer;
+  right: -20px;
+  bottom: auto;
+  background-position: left top;
+  background-image: url('skin9/default/next_button_up.png');
+}
+/*	inner next button hover state */
+#JQuerySlider1_next_in.hover {
+  width: 47px;
+  height: 47px;
+  cursor: pointer;
+  background-image: url('skin9/default/next_button_over.png');
+  background-position: left top;
+}
